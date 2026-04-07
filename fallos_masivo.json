@@ -1,0 +1,95 @@
+{
+  "fallos": [
+    {
+      "fila": 7,
+      "item": "Aeropuerto Internacional Felipe ┴ngeles, S.A. de C.V.",
+      "motivo": "No se pudo mapear institucion 'Aeropuerto Internacional Felipe ┴ngeles, S.A. de C.V.' en ramo 4"
+    },
+    {
+      "fila": 8,
+      "item": "Aerolφnea del Estado Mexicano, S.A. de C.V.",
+      "motivo": "No se pudo mapear institucion 'Aerolφnea del Estado Mexicano, S.A. de C.V.' en ramo 4"
+    },
+    {
+      "fila": 9,
+      "item": "Grupo Aeroportuario, Ferroviario, de Servicios Auxiliares y Conexos, O",
+      "motivo": "No se pudo mapear institucion 'Grupo Aeroportuario, Ferroviario, de Servicios Auxiliares y Conexos, Olmeca-Maya-Mexica, S.A. de C.V.' en ramo 4"
+    },
+    {
+      "fila": 10,
+      "item": "Tren Maya, S.A. de C.V.",
+      "motivo": "No se pudo mapear institucion 'Tren Maya, S.A. de C.V.' en ramo 4"
+    },
+    {
+      "fila": 36,
+      "item": "Guardia Nacional",
+      "motivo": "No se pudo mapear institucion 'Guardia Nacional' en ramo 14"
+    },
+    {
+      "fila": 51,
+      "item": "Seguros de CrΘdito a la Vivienda SHF, S.A. de C.V.",
+      "motivo": "No se pudo mapear institucion 'Seguros de CrΘdito a la Vivienda SHF, S.A. de C.V.' en ramo 6"
+    },
+    {
+      "fila": 52,
+      "item": "Fondo Especial de Asistencia TΘcnica y Garantφa para CrΘditos Agropecu",
+      "motivo": "No se pudo mapear institucion 'Fondo Especial de Asistencia TΘcnica y Garantφa para CrΘditos Agropecuarios' en ramo 6"
+    },
+    {
+      "fila": 56,
+      "item": "Fondo de Operaci≤n y Financiamiento Bancario a la Vivienda",
+      "motivo": "No se pudo mapear institucion 'Fondo de Operaci≤n y Financiamiento Bancario a la Vivienda' en ramo 6"
+    },
+    {
+      "fila": 57,
+      "item": "Fondo Especial para Financiamientos Agropecuarios",
+      "motivo": "No se pudo mapear institucion 'Fondo Especial para Financiamientos Agropecuarios' en ramo 6"
+    },
+    {
+      "fila": 81,
+      "item": "Leche para el Bienestar, S.A. de C.V.",
+      "motivo": "No se pudo mapear institucion 'Leche para el Bienestar, S.A. de C.V.' en ramo 8"
+    },
+    {
+      "fila": 82,
+      "item": "Universidad Aut≤noma Chapingo",
+      "motivo": "No se pudo mapear institucion 'Universidad Aut≤noma Chapingo' en ramo 8"
+    },
+    {
+      "fila": 93,
+      "item": "Secretarφa Anticorrupci≤n y Buen Gobierno;",
+      "motivo": "No se pudo mapear institucion 'Secretarφa Anticorrupci≤n y Buen Gobierno;  ' en ramo 11"
+    },
+    {
+      "fila": 98,
+      "item": "Universidad Aut≤noma Metropolitana",
+      "motivo": "No se pudo mapear institucion 'Universidad Aut≤noma Metropolitana' en ramo 11"
+    },
+    {
+      "fila": 113,
+      "item": "Universidad Aut≤noma Agraria Antonio Narro",
+      "motivo": "No se pudo mapear institucion 'Universidad Aut≤noma Agraria Antonio Narro' en ramo 11"
+    },
+    {
+      "fila": 189,
+      "item": "Servicios de Salud del Instituto Mexicano del Seguro Social para el Bi",
+      "motivo": "No se pudo mapear sector: IMSS"
+    },
+    {
+      "fila": 190,
+      "item": "Comisi≤n Federal de Electricidad",
+      "motivo": "No se pudo mapear institucion 'Comisi≤n Federal de Electricidad' en ramo 53"
+    },
+    {
+      "fila": 191,
+      "item": "Petr≤leos Mexicanos",
+      "motivo": "No se pudo mapear institucion 'Petr≤leos Mexicanos' en ramo 52"
+    },
+    {
+      "fila": 194,
+      "item": "Informaci≤n Nacional Estadφstica y Geogrßfica",
+      "motivo": "No se pudo mapear sector: Informaci≤n Nacional Estadφstica y Geogrßfica"
+    }
+  ],
+  "conteo": 18
+}
